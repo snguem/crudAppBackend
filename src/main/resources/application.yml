@@ -1,0 +1,39 @@
+server:
+  port: 3303
+  forward-headers-strategy: framework
+  servlet:
+    context-path: /api/crud-init/
+security:
+  jwt:
+    token:
+      secret-key: "88528482B4D62516554w33115555001fgd28482B4D62516554644"
+
+spring:
+  profiles:
+    active: dev
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: false
+  application:
+    name: crudInitiate
+
+springdoc:
+  api-docs:
+    enabled: true
+    path: /v3/api-docs
+  swagger-ui:
+    enabled: true
+    path: /swagger-ui.html
+---
+spring:
+  config:
+    activate:
+      on-profile: dev
+    import: classpath:logs-dev.yml
+---
+spring:
+  config:
+    activate:
+      on-profile: prod
+    import: classpath:logs-prod.yml

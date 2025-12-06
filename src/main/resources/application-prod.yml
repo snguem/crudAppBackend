@@ -1,0 +1,15 @@
+#
+#spring:
+#  datasource:
+#    name: crud_initiate
+#    host: 127.0.0.1
+#    username: @user_
+#    password: @user_password
+#    driver-class-name: com.mysql.cj.jdbc.Driver
+#    url: jdbc:mysql://${spring.datasource.host}:3306/${spring.datasource.name}?createDatabaseIfNotExist=true&serverTimezone=UTC
+#logging:
+#  file:
+#    name: logs/app.log
+#  level:
+#    root: INFO
+#    org.springframework: DEBUG
